@@ -1,0 +1,9 @@
+mon-depot/
+├── index.html        ← la page d'accueil (le fichier fourni)
+├── v01/
+│   └── index.html    ← première expérimentation
+├── v02/
+│   ├── index.html
+│   └── images/
+└── v03/
+    └── index.html
